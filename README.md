@@ -1,14 +1,8 @@
 # MitoSkim
 
-```
-        ___  ____ _        _____ _    _
-        |  \/  (_) |      /  ___| |  (_)
-        | .  . |_| |_ ___ \ `--.| | ___ _ __ ___
-        | |\/| | | __/ _ \ `--. \ |/ / | '_ ` _ \
-        | |  | | | || (_) /\__/ /   <| | | | | | |
-        \_|  |_/_|\__\___/\____/|_|\_\_|_| |_| |_|
-  mitochondrial genomes and trees from genome skims   v1.0
-```
+<p align="center">
+  <img src="docs/mitoskim_logo.svg" alt="MitoSkim: mitochondrial genomes and trees from genome skims, v1.0" width="620">
+</p>
 
 MitoSkim recovers plant mitochondrial data from genome skims, the low-coverage
 shotgun libraries routinely sequenced from herbarium specimens and for plastome or
@@ -897,10 +891,7 @@ settings.
   one of about 58,500 positions called by both.
 
 On real data the workflow was applied to herbarium genome skims of 51 Morelloid
-*Solanum* samples on the CSC Roihu cluster (Winslow et al., in preparation). De novo
-assemblies of 37 samples and *S. lycopersicum* agreed with the mapping consensus at
-more than 99.99% of jointly called positions; apart from seven indels placed in
-different alignment columns, the two differed at only 18 sites in seven samples.
+*Solanum* samples.
 
 ---
 
